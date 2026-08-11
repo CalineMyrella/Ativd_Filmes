@@ -1,8 +1,5 @@
 # 🎬 Exercício HTML - Página de Filme: A Princesa e o Sapo
 
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
-[![SENAI](https://img.shields.io/badge/SENAI-Exerc%C3%ADcio-red?style=for-the-badge)](https://www.senai.br/)
-
 Este repositório contém a resolução do **Exercício de Aplicação: Desenvolvendo uma Página Web**, proposto no curso do **SENAI**. O objetivo da atividade é aplicar os conceitos básicos de estruturação em HTML criando uma página sobre o filme **A Princesa e o Sapo**.
 
 
